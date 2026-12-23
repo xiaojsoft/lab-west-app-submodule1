@@ -1,0 +1,9 @@
+manifest:
+  self:
+    path: models/libs/submodule1
+
+  projects:
+    - name: sub_model2
+      url: https://github.com/xiaojsoft/lab-west-app-submodule2
+      path: models/libs/submodule2
+      revision: master
