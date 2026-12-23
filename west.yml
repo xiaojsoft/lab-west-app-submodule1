@@ -16,3 +16,4 @@ manifest:
       url: https://github.com/xiaojsoft/lab-west-app-submodule2
       path: models/libs/submodule2
       revision: master
+      import: true
